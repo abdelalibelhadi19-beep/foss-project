@@ -1,0 +1,8 @@
+foss-project
+git init
+about_foss.txt
+git status
+git add about_foss.txt
+git commit -m"add about_foss.txt file"
+https://github.com/abdelalibelhadi/foss-repo.git 
+git branch -M main
